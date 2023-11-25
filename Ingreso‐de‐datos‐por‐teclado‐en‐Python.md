@@ -16,17 +16,13 @@ _Para convertir la entrada del usuario a otros tipos, como entero o flotante, pu
 
 # _Aquí hay ejemplos:_
 
-> ### _edad_str = input("Ingrese su edad: ")_
-
-> ### _edad = int(edad_str)_
+> ### edad_str = int(input())
 
 _En este ejemplo, edad_str es la entrada del usuario almacenada como una cadena, y int(edad_str) convierte esa cadena a un valor entero._
 
 # _Para convertir a flotante:_
 
-> ### _altura_str = input("Ingrese su altura en metros: ")_
-
-> ### _altura = float(altura_str)_
+> ### altura_str = float(input())
 
 _Aquí, altura_str es la entrada del usuario como cadena, y float(altura_str) la convierte a un valor de punto flotante._
 
